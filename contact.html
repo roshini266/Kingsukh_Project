@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — King Sukh Guest House</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="contact">
+  <nav class="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand">King <span>Sukh</span></a>
+    <button class="nav-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html" class="">Home</a></li>
+      <li><a href="about.html" class="">About</a></li>
+      <li><a href="rooms.html" class="">Rooms</a></li>
+      <li><a href="gallery.html" class="">Gallery</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+  <header class="hero hero-sub" style="--hero-image:url('assets/small.jpg')">
+    <div class="container hero-content">
+      <h1 class="title">Get in Touch</h1>
+      <p class="subtitle">Questions, bookings, special requests—we’re here for you.</p>
+    </div>
+  </header>
+
+  <section class="contact container">
+    <form id="contactForm" class="card">
+      <div class="grid-2">
+        <label>Full Name
+          <input type="text" name="name" placeholder="Your Name" required>
+        </label>
+        <label>Email
+          <input type="email" name="email" placeholder="you@example.com" required>
+        </label>
+      </div>
+      <label>Message
+        <textarea name="message" rows="6" placeholder="Tell us how we can help" required></textarea>
+      </label>
+      <div class="actions">
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <a class="btn btn-outline" href="tel:+910000000000">Call Us</a>
+      </div>
+    </form>
+
+    <aside class="contact-aside card">
+      <h3>Find Us</h3>
+      <p>Near popular attractions and peaceful nature trails.</p>
+      <div class="map-embed">
+        <!-- Placeholder map frame: replace src with your Google Maps embed if available -->
+        <iframe title="Map" src="https://maps.google.com/maps?q=India&t=&z=5&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+      </div>
+      <div class="socials">
+        <img src="assets/facebook.png" alt="Facebook">
+        <img src="assets/instagram.png" alt="Instagram">
+        <img src="assets/twitter.png" alt="Twitter">
+        <img src="assets/youtube.png" alt="YouTube">
+      </div>
+    </aside>
+  </section>
+
+  <footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <h3>King <span>Sukh</span> Guest House</h3>
+      <p>Feel the charm of nature with warm hospitality.</p>
+    </div>
+    <div class="footer-socials">
+      <a href="#" aria-label="Facebook"><img src="assets/facebook.png" alt="Facebook"></a>
+      <a href="#" aria-label="Instagram"><img src="assets/instagram.png" alt="Instagram"></a>
+      <a href="#" aria-label="Twitter"><img src="assets/twitter.png" alt="Twitter / X"></a>
+      <a href="#" aria-label="YouTube"><img src="assets/youtube.png" alt="YouTube"></a>
+    </div>
+    <p class="copyright">© 2025 King Sukh Guest House • All rights reserved.</p>
+  </div>
+</footer>
+  <script src="script.js"></script>
+</body>
+</html>
